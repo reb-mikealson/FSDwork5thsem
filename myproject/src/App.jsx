@@ -1,16 +1,12 @@
 import React from 'react'
-import Card from './components/Card'
+import Student from './Components/Student'
 
 const App = () => {
   return (
-    <div>
-      <Card />
-      <Card />
-      <Card />
-      <Card />
-      <Card />
-
-
+    <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
+      <Student />
+      <Student />
+      <Student />
     </div>
   )
 }
